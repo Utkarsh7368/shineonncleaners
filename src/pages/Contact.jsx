@@ -7,13 +7,13 @@ export default function Contact() {
     <div className="min-h-screen bg-brand-bg pt-20">
       
       {/* Hero Banner */}
-      <div className="bg-primary relative overflow-hidden text-gray-900 py-20">
+      <div className="bg-primary relative overflow-hidden text-white py-20">
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1584820927498-cafe4c247477?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center mix-blend-overlay opacity-20" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-6xl font-bold mb-4"
+            className="text-4xl md:text-6xl font-bold mb-4 text-white"
           >
             Get in Touch
           </motion.h1>
@@ -21,7 +21,7 @@ export default function Contact() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="text-xl text-gray-700 max-w-2xl mx-auto"
+            className="text-xl text-blue-100 max-w-2xl mx-auto"
           >
             Have a question about our products or want to discuss bulk orders? We're here to help.
           </motion.p>
