@@ -70,18 +70,18 @@ export default function Hero() {
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1, delay: 0.2 }}
-            className="relative h-[600px] w-full hidden lg:block"
+            className="relative h-[400px] lg:h-[600px] w-full mt-12 lg:mt-0"
           >
             {/* Third bottle (Toilet Cleaner) */}
             <motion.div 
               animate={{ y: [-10, 10, -10], rotateZ: [2, -2, 2] }}
               transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute top-8 left-8 z-10"
+              className="absolute top-4 lg:top-8 left-0 lg:left-8 z-10"
             >
               <img 
                 src={toiletCleanerImg} 
                 alt="Toilet Cleaner"
-                className="h-[240px] w-auto object-contain filter drop-shadow-[0_15px_15px_rgba(59,130,246,0.2)] drop-shadow-[0_20px_20px_rgba(0,0,0,0.2)] hover:scale-105 transition-transform duration-500"
+                className="h-[160px] lg:h-[240px] w-auto object-contain filter drop-shadow-[0_15px_15px_rgba(59,130,246,0.2)] drop-shadow-[0_20px_20px_rgba(0,0,0,0.2)] hover:scale-105 transition-transform duration-500"
               />
             </motion.div>
 
@@ -89,12 +89,12 @@ export default function Hero() {
             <motion.div 
               animate={{ y: [15, -15, 15], rotateZ: [-2, 2, -2] }}
               transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute top-10 right-24 z-20"
+              className="absolute top-0 lg:top-10 right-4 lg:right-24 z-20"
             >
               <img 
                 src={glassCleanerImg} 
                 alt="Glass Cleaner"
-                className="h-[380px] w-auto object-contain filter drop-shadow-[0_20px_20px_rgba(0,194,203,0.15)] drop-shadow-[0_30px_30px_rgba(0,0,0,0.25)] hover:scale-105 transition-transform duration-500"
+                className="h-[260px] lg:h-[380px] w-auto object-contain filter drop-shadow-[0_20px_20px_rgba(0,194,203,0.15)] drop-shadow-[0_30px_30px_rgba(0,0,0,0.25)] hover:scale-105 transition-transform duration-500"
               />
             </motion.div>
 
@@ -102,12 +102,12 @@ export default function Hero() {
             <motion.div 
               animate={{ y: [-15, 15, -15], rotateZ: [3, -3, 3] }}
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute bottom-16 left-16 z-30"
+              className="absolute bottom-12 lg:bottom-16 left-12 lg:left-16 z-30"
             >
               <img 
                 src={floorCleanerImg} 
                 alt="Floor Cleaner"
-                className="h-[280px] w-auto object-contain filter drop-shadow-[0_15px_15px_rgba(255,209,102,0.15)] drop-shadow-[0_20px_20px_rgba(0,0,0,0.25)] hover:scale-105 transition-transform duration-500"
+                className="h-[200px] lg:h-[280px] w-auto object-contain filter drop-shadow-[0_15px_15px_rgba(255,209,102,0.15)] drop-shadow-[0_20px_20px_rgba(0,0,0,0.25)] hover:scale-105 transition-transform duration-500"
               />
             </motion.div>
 
