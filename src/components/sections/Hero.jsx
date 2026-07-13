@@ -5,6 +5,7 @@ import { Link } from 'react-router-dom';
 import glassCleanerImg from '../../assets/products/glass_cleaner.png';
 import floorCleanerImg from '../../assets/products/floor_cleaner.png';
 import toiletCleanerImg from '../../assets/products/toilet_cleaner.png';
+import fabricWhitenerImg from '../../assets/products/fabric_whitener.png';
 
 export default function Hero() {
   return (
@@ -108,6 +109,19 @@ export default function Hero() {
                 src={floorCleanerImg} 
                 alt="Floor Cleaner"
                 className="h-[200px] lg:h-[280px] w-auto object-contain filter drop-shadow-[0_15px_15px_rgba(255,209,102,0.15)] drop-shadow-[0_20px_20px_rgba(0,0,0,0.25)] hover:scale-105 transition-transform duration-500"
+              />
+            </motion.div>
+
+            {/* Fourth bottle (Fabric Whitener) */}
+            <motion.div 
+              animate={{ y: [12, -12, 12], rotateZ: [-4, 4, -4] }}
+              transition={{ duration: 6.5, repeat: Infinity, ease: "easeInOut" }}
+              className="absolute bottom-8 lg:bottom-12 right-2 lg:right-10 z-40"
+            >
+              <img 
+                src={fabricWhitenerImg} 
+                alt="Fabric Whitener"
+                className="h-[150px] lg:h-[220px] w-auto object-contain filter drop-shadow-[0_15px_15px_rgba(239,68,68,0.15)] drop-shadow-[0_20px_20px_rgba(0,0,0,0.25)] hover:scale-105 transition-transform duration-500"
               />
             </motion.div>
 
